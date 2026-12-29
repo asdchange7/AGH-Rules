@@ -1,0 +1,10 @@
+! Title: AGH Rules
+||turingminipro.sparta.html5.qq.com^
+||secureserver213.sparta.html5.qq.com^
+@@||www.googleadservices.com^$badfilter
+@@||pagead.l.doubleclick.net^$badfilter
+@@||aax-fe.amazon.co.jp^$badfilter
+@@||app.adjust.com^$badfilter
+@@||go.adjust.com^$badfilter
+@@||app.appsflyer.com^$badfilter
+@@||redirect.appmetrica.yandex.com^$badfilter
